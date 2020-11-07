@@ -3,7 +3,7 @@ In dit project maken wij een Nestkast die bevat camera die video's opneemt wanne
 
 Zo kan je zien hoe het koolmees zicht evolueren binnen het Nestkast.
 
-# Onderdelen
+## Onderdelen
 - Raspberry Pi 4
 - Raspberry Pi camera V2 (8MP/1080p)
 - Raspberry Pi PIR bewegingssensor (HC-SR501)
