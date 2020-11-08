@@ -26,5 +26,16 @@
 ![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20Pi%204.jpg)
 
 # Raspberry Pi camera V2
+**de specificaties zijn:**
+De v2 Camera Module heeft een Sony IMX219 8 megapixel sensor (vergeleken met de 5 megapixel OmniVision OV5647 sensor van de originele camera).
+
+De cameramodule kan worden gebruikt om zowel high-definition video als foto's te maken. Die kan gebruiken voor time-lapse, slow-motion en andere slimme video's. U kunt ook de bibliotheken gebruiken die we met de camera hebben gebundeld om effecten te creëren.
+
+U kunt alle bloederige details over IMX219 en de Exmor R-sensorarchitectuur met achtergrondverlichting lezen op de website van Sony, maar het volstaat om te zeggen dat dit meer is dan alleen een resolutie-upgrade: het is een sprong voorwaarts in beeldkwaliteit, kleurgetrouwheid en weinig licht prestatie. Het ondersteunt 1080p30-, 720p60- en VGA90-videomodi, evenals het vastleggen van foto's. Het wordt via een lintkabel van 15 cm bevestigd aan de CSI-poort op de Raspberry Pi.
+
+[Meer INFO over de Raspberry Pi camera V2](https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home)
+
+![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20Pi%204.jpg)
+
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
