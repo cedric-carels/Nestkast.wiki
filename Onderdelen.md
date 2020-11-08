@@ -26,7 +26,7 @@
 ![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20Pi%204.jpg)
 
 # Raspberry Pi camera V2
-**de specificaties zijn:**
+**De specificaties zijn:**
 De v2 Camera Module heeft een Sony IMX219 8 megapixel sensor (vergeleken met de 5 megapixel OmniVision OV5647 sensor van de originele camera).
 
 De cameramodule kan worden gebruikt om zowel high-definition video als foto's te maken. Die kan gebruiken voor time-lapse, slow-motion en andere slimme video's. U kunt ook de bibliotheken gebruiken die we met de camera hebben gebundeld om effecten te creëren.
