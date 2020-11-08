@@ -1,5 +1,5 @@
 # Raspberry Pi
-**De Raspberry Pi is een kleine computer, en de specificaties zijn:**
+**De Raspberry Pi is een kleine computer met de volgende specificaties:**
 - Broadcom BCM2711, Quad Core Cortex-A72 (ARM v8) 64-bits SoC @ 1,5 GHz
 - 2 GB, 4 GB of 8 GB LPDDR4-3200 SDRAM (afhankelijk van model)
 - 2,4 GHz en 5,0 GHz IEEE 802.11ac draadloos, Bluetooth 5.0, BLE
