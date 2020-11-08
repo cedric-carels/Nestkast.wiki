@@ -21,6 +21,7 @@
 - Power over Ethernet (PoE) ingeschakeld (vereist aparte PoE HAT)
 - Bedrijfstemperatuur: 0 - 50 graden C omgevingstemperatuur
 
+[Meer INFO over de Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home)
 
 
 
