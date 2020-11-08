@@ -23,7 +23,8 @@
 
 [Meer INFO over de Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home)
 
-![]()
+![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20Pi%204.jpg)
 
+# Raspberry Pi camera V2
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
