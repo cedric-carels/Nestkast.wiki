@@ -1,4 +1,4 @@
-# Welkom bij de Nestkast-koolmees wiki!
+# Welkom bij de Nestkast wiki!
 In dit project maken wij een Nestkast die bevat camera die video's opneemt wanneer er beweging binnen wordt gedeteerd, En de video's kunnen bekeken worden op ownCloud-opslagserver.
 
 Zo kan je zien hoe het koolmees zicht evolueren binnen het Nestkast.
