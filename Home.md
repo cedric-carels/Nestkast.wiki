@@ -7,6 +7,6 @@ Zo kan je zien hoe het vogels zicht evolueren binnen het Nestkast.
 - Raspberry Pi 4
 - Raspberry Pi camera V2 (8MP/1080p)
 - Raspberry Pi PIR bewegingssensor (HC-SR501)
-- Nestkast koolmees (kan kiezen welke stijl je wil)
+- Nestkast (je eigen keus naar vogels)
 
 [Meer INFO over de Onderdelen](https://github.com/cedric-carels/Nestkast-koolmees/wiki/Onderdelen)
