@@ -1,29 +1,29 @@
-# Welkom bij de Nestkast wiki!
-In dit project maken wij een Nestkast die bevat camera die video's opneemt wanneer er beweging binnen wordt gedeteerd, En de video's kunnen bekeken worden op ownCloud-opslagserver.
+# Welkom bij de NestkastCam!
+NestkastCam is een nestkast met ingebouwde camera die video opnames maakt van de vogels die het nestkast zullen bezoeken. 
+Als de vogel het nestkast betreedt, zal de bewegingssensor de camera aansturen en krijg je prachtig video materiaal van wat er zich in het nestkast afspeelt.
+De geregistreerde beelden kunnen bekenen worden op de ownCloud-opslagserver.
 
-Zo kan je zien hoe het vogels zicht evolueren binnen het Nestkast.
 
 ## Onderdelen
 - Raspberry Pi 4
 - Raspberry Pi camera V2 (8MP/1080p)
-- Raspberry Pi PIR bewegingssensor (HC-SR501)
-- Nestkast (je eigen keus naar vogels)
+- PIR bewegingssensor (HC-SR501)
+- Nestkast (zelf te bouwen of aan te kopen)
 
 [Meer INFO over de Onderdelen](https://github.com/cedric-carels/Nestkast/wiki/Onderdelen)
 
-## Schematisch
-Hoe je Raspberry pi camera V2 en Raspberry Pi PIR bewegingssensor aansluiten.
+## Schema
+Hoe je Raspberry Pi camera V2 en Raspberry Pi PIR bewegingssensor aansluit.
 
 [Meer INFO over de Schematisch](https://github.com/cedric-carels/Nestkast/wiki/Schematisch)
 
 ## Nestkast
-Meer INFO over soorten vogels en wat is het juiste keus van Nestkast
+Aangezien er veel verschillende vogels bestaan die elk een specifieke broedplaats zullen kiezen, vind je hierna meer informatie over de verschillende nestkasttypes.
 
 [Meer INFO over de Nestkast](https://github.com/cedric-carels/Nestkast/wiki/Nestkast)
 
 ## Python-programma
-
-[Meer INFO over de Python-programma](https://github.com/cedric-carels/Nestkast/wiki/Python-programma)
+.[Meer INFO over de Python-programma](https://github.com/cedric-carels/Nestkast/wiki/Python-programma)
 
 ## Installatie
 
