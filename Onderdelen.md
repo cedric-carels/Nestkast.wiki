@@ -35,7 +35,7 @@ U kunt alle bloederige details over IMX219 en de Exmor R-sensorarchitectuur met 
 
 [Meer INFO over de Raspberry Pi camera V2](https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home)
 
-![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20Pi%204.jpg)
+![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20pi%204%20%2B%20camera%20v2.jpg)
 
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
