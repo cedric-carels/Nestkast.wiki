@@ -8,3 +8,5 @@ Zo kan je zien hoe het koolmees zicht evolueren binnen het Nestkast.
 - Raspberry Pi camera V2 (8MP/1080p)
 - Raspberry Pi PIR bewegingssensor (HC-SR501)
 - Nestkast koolmees (kan kiezen welke stijl je wil)
+
+[Meer INFO over de Onderdelen]()
