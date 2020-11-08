@@ -1,4 +1,6 @@
 # Nestkast
+wil je zelf bouwen, er zijn paar belangrijke dingen dat je niet mag vergeten.
+
 **zelf bouwen, bouwtips:**
 - Gebruik altijd natuurlijke materialen zoals hout. De kast moet tegen weer en wind bestand zijn.
 - Hout moet minstens anderhalve centimeter dik zijn.
