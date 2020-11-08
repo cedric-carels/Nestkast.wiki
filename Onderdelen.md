@@ -42,6 +42,6 @@ PIR staat voor passieve infrarooddetectie. De sensor meet variaties van infraroo
 
 [Meer INFO over de Raspberry Pi PIR bewegingssensor](https://nl.banggood.com/HC-SR501-Adjustable-Infrared-IR-Pyroelectric-PIR-Module-Motion-Sensor-Human-Body-Induction-Detector-p-1545488.html?utm_source=googleshopping&utm_medium=cpc_organic&gmcCountry=BE&utm_content=minha&utm_campaign=minha-beg-nl-pc&currency=EUR&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgcs&utm_content=xibei&utm_campaign=xibei-pla-beg-pc-nl-all-rm-purchase-0314&gclid=Cj0KCQiAy579BRCPARIsAB6QoIZSpAfX46l2E_hkiPcnI8T7r5GJatV-y6ZXhqn4Z1p7XwO6zjnIyGoaAvl3EALw_wcB&cur_warehouse=CN)
 
-![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20pi%204%20%2B%20camera%20v2.jpg)
+![](https://github.com/cedric-carels/Nestkast/blob/main/PIR%20bewegingssensor.jpg)
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
