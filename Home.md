@@ -31,3 +31,10 @@ Hier bevindt u zicht meer uitleg over het werking van Python-programma
 Hier bevindt u zicht meer uitleg over het Installatie
 
 [Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/Installatie)
+
+## Voeding
+Raspberry Pi heeft stroom nodig, het kan op 2 mogelijke manier zijn:
+- Ligt jouw nestkast te ver van jouw huis (gebruik van zonnepanelen)
+- Ligt jouw nestkast dicht bij jouw thuis (gebruik van kabel)
+
+[Meer INFO over de Voeding](https://github.com/cedric-carels/Nestkast/wiki/Voeding)
