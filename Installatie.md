@@ -14,5 +14,6 @@ dat zijn programma's die je nodig heb om zo je op iphone of laptop die je op afs
 **toeganspuntsoftware**
 - je kan eigen wifi maken op je router
 
+[Meer INFO over gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
