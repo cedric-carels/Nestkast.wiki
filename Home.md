@@ -23,8 +23,11 @@ Aangezien er veel verschillende vogels bestaan die elk een specifieke broedplaat
 [Meer INFO over de Nestkast](https://github.com/cedric-carels/Nestkast/wiki/Nestkast)
 
 ## Python-programma
+Hier bevindt u zicht meer uitleg over het werking van Python-programma
+
 [Meer INFO over de Python-programma](https://github.com/cedric-carels/Nestkast/wiki/Python-programma)
 
 ## Installatie
+Hier bevindt u zicht meer uitleg over het Installatie
 
 [Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/Installatie)
