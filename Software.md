@@ -2,7 +2,7 @@ Het software is wat voor bibliotheken zitten er in het Raspberry Pi
 
 ### Raspberry Pi als een gerouteerd draadloos toegangspunt
 **Netwerkbeheersoftware**
-- ``hostapd`` zorgt ervoor dat jij access point hebt
+- ``hostapd`` accespoint softwarepakket
 - ``dnsmasq`` zorgt ervoor dat netwerkbeheerdiensten aan draadloze clients te kunnen leveren
 
 **Netwerkrouter**
