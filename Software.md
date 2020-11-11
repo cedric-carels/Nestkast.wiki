@@ -1,20 +1,22 @@
 Het software is wat voor bibliotheken zitten er in het Raspberry Pi
 
 ### Raspberry Pi als een gerouteerd draadloos toegangspunt
-**Netwerkbeheersoftware**
-- ``hostapd`` acces point softwarepakket
-- ``dnsmasq`` zorgt ervoor dat netwerkbeheerdiensten aan draadloze clients te kunnen leveren
+**Toegangspunt en de netwerkbeheersoftware**
+- ``hostapd``: acces point softwarepakket
+- ``dnsmasq``: Netwerkbeheerdiensten aan draadloze clients
+- ``netfilter-persistent`` en ``iptables-persistent``: firewallregels op te slaan en herstellen bij opstarten van Raspberry Pi
 
 **Netwerkrouter**
-- ``dhcpcd`` zorgt ervoor dat jij het statische IP-adres te configureren
-- ``routed-ap.conf`` zorgt ervoor dat jij IP-maskering hebt
+- ``dhcpcd``: IP-configuratie van de draadloze interface
+- ``routed-ap.conf`` schakel routering en IP-maskering in
 
-**DCHP- en DNS-services**
-- zorgt ervoor dat je eigen IP-router heb
+[Meer INFO over Raspberry Pi als een gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
-**toeganspuntsoftware**
-- je kan eigen wifi maken op je router
+### OwnCloud
 
-[Meer INFO over gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
+
+
+
+
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
