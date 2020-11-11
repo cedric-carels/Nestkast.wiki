@@ -32,7 +32,7 @@ Hier bevindt u zicht meer uitleg over het werking van Python-programma
 
 Hier bevindt je zicht meer uitleg over ownCloud en de instructie om ownCloud-server installeren.
 
-[Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/ownCloud)
+[Meer INFO over de ownCloud](https://github.com/cedric-carels/Nestkast/wiki/ownCloud)
 
 **Software**
 
