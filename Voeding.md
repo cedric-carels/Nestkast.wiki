@@ -21,6 +21,6 @@ Voor nestkast project is het helaas niet mogelijk om elektriciteit te voorzien m
 
 deze heb je nodig om volledig kunnen werken om Rasberry Pi te voeden. zie het links over hoeveel PI 4, zonnepaneel en batterij watt verbruik.
 
-[Meer INFO over hoeveel watt verbruik]()
+[Meer INFO over hoeveel watt verbruik](https://github.com/cedric-carels/Nestkast/blob/main/Verbruik%20wh.pdf)
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
