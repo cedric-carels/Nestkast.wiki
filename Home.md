@@ -28,9 +28,19 @@ Hier bevindt u zicht meer uitleg over het werking van Python-programma
 [Meer INFO over de Python-programma](https://github.com/cedric-carels/Nestkast/wiki/Python-programma)
 
 ## Installatie
-Hier bevindt u zicht meer uitleg over het Installatie
+**OwnCloud**
+Hier bevindt je zicht meer uitleg over ownCloud en de instructie om ownCloud-server installeren.
 
-[Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/Installatie)
+[Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/ownCloud)
+
+**Installatiescript**
+Hier bevindt je zicht meer uitleg over instructies van installatiescript
+
+[Meer INFO over de Installatiescript](https://github.com/cedric-carels/Nestkast/wiki/Installatiescript)
+**Installatiescript**
+Hier bevindt je zicht meer uitleg over instructies van installatiescript
+
+[Meer INFO over de Installatiescript](https://github.com/cedric-carels/Nestkast/wiki/Installatiescript)
 
 ## Voeding
 Raspberry Pi heeft stroom nodig, het kan op 2 mogelijke manier zijn:
