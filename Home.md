@@ -33,10 +33,11 @@ Hier bevindt je zicht meer uitleg over ownCloud en de instructie om ownCloud-ser
 
 [Meer INFO over de Installatie](https://github.com/cedric-carels/Nestkast/wiki/ownCloud)
 
-**Installatiescript**
-Hier bevindt je zicht meer uitleg over instructies van installatiescript
+**software**
+Hier bevindt je zicht meer uitleg over wat voor software in Raspberry Pi zit.
 
-[Meer INFO over de Installatiescript](https://github.com/cedric-carels/Nestkast/wiki/Installatiescript)
+[Meer INFO over de Software](https://github.com/cedric-carels/Nestkast/wiki/Software)
+
 **Installatiescript**
 Hier bevindt je zicht meer uitleg over instructies van installatiescript
 
