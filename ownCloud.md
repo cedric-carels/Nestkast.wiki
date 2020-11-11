@@ -1,6 +1,13 @@
-**OwnCloud**
-- zorgt ervoor dat je langs Raspberry Pi toegang heb om video's te bekijken
-- of documenten die je wil insteken op Raspberry Pi (Raspberry Pi is zelfde als kleine computer)
+ownCloud is een gratis filehostingapplicatie waarmee je een persoonlijke online opslagruimte kan creëren. Via een webinterface heb je vanaf elke browser toegang tot je bestanden. Je kan ook via desktop-clients en mobiele apps bestanden up- en downloaden (inclusief gegevenssynchronisatie). Naast de functie als dataserver biedt ownCloud nog diverse andere functies:
+
+- Kalender/planner
+- Adresboek
+- Muziek- en videoplayer
+- Weergeven van beeld-, PDF- en Microsoft Officebestanden
+- Editor voor OpenDocument-bestanden
+- Beheer van rechten voor gebruikers en groepen
+
+De videobestanden die in het Nestkast opgenomen worden op ownCloud opgeslagen, zodat u op elke apparaat toegang hebt om vidoe's te downloaden of verwijderen.
 
 [Meer INFO over ownCloud](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
