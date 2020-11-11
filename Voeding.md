@@ -19,4 +19,8 @@ Voor nestkast project is het helaas niet mogelijk om elektriciteit te voorzien m
 
 [Meer INFO over kopen van zonnepaneel](https://nl.banggood.com/150W-18V-Highly-Flexible-Monocrystalline-Solar-Panel-Connector-Car-Boat-Camping-p-1664111.html?rmmds=detail-left-hotproducts__1&cur_warehouse=USA)
 
+deze heb je nodig om volledig kunnen werken om Rasberry Pi te voeden. zie het links over hoeveel PI 4, zonnepaneel en batterij watt verbruik.
+
+[Meer INFO over hoeveel watt verbruik]()
+
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
