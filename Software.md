@@ -17,6 +17,6 @@ Zorgt ervoor dat je kan inloggen op ownCloud
 - ``apache2``
 - ``PHP``
 
-[Meer INFO over OwnCloud](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+[Meer INFO over hoe inloggen via OwnCloud](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
