@@ -1,4 +1,4 @@
-ownCloud is een gratis filehostingapplicatie waarmee je een persoonlijke online opslagruimte kan creëren. Via een webinterface heb je vanaf elke browser toegang tot je bestanden. Je kan ook via desktop-clients en mobiele apps bestanden up- en downloaden (inclusief gegevenssynchronisatie). Naast de functie als dataserver biedt ownCloud nog diverse andere functies:
+OwnCloud is een gratise filehostingapplicatie waarmee je een persoonlijke online opslagruimte kan creëren. Via een webinterface heb je vanaf elke browser toegang tot je bestanden. Je kan ook via desktop-clients en mobiele apps bestanden up- en downloaden (inclusief gegevenssynchronisatie). Naast de functie als dataserver biedt ownCloud nog diverse andere functies:
 
 - Kalender/planner
 - Adresboek
