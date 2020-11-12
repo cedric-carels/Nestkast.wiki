@@ -5,7 +5,7 @@
 
 **Zonnepanelen en batterij:**
 
-Omdat het onmogelijk is om stroomkabels te voorzien midden in een bos, moet er naar een andere oplossing gezocht worden op de Raspberry Pi van stroom te voorzien. Dit kan om zonnepanelen in combinatie met een batterij te voorzien.
+Omdat het onmogelijk is om stroomkabels te voorzien midden in een bos, moet er naar een andere oplossing gezocht worden om de Raspberry Pi van stroom te voorzien. Dit kan door zonnepanelen in combinatie met een batterij te voorzien.
 
 **Welk materiaal heb je hiervoor nodig?**
 - Omvormer tussen batterij en PI 4
@@ -21,8 +21,8 @@ Omdat het onmogelijk is om stroomkabels te voorzien midden in een bos, moet er n
 
 [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterijbatterij](https://benl.rs-online.com/web/p/solar-power-regulators/9054536)
 
-deze heb je nodig om volledig kunnen werken om Rasberry Pi te voeden. zie het links over hoeveel PI 4, zonnepaneel en batterij watt verbruik.
+Om een idee te hebben over het verbruik van de Raspberry Pi, de zonnepanelen en de batterij, klik je op onderstaande link.
 
-[Meer INFO over hoeveel watt verbruik](https://github.com/cedric-carels/Nestkast/blob/main/Verbruik%20wh.pdf)
+[Meer INFO over verbruik](https://github.com/cedric-carels/Nestkast/blob/main/Verbruik%20wh.pdf)
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
