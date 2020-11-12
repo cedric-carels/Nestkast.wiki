@@ -25,16 +25,15 @@ Hierna vind je een overzicht van de eventuele kosten :
 
 [Meer INFO aankoop zonnepanelen](https://nl.banggood.com/150W-18V-Highly-Flexible-Monocrystalline-Solar-Panel-Connector-Car-Boat-Camping-p-1664111.html?rmmds=detail-left-hotproducts__1&cur_warehouse=USA)
 
-**Extra kosten voor gebruik van woning**
-- Het extra voorzien stopcontact
-- Het kabel aanleggen tot vogelhuis
-- Het afwerking materiaal
-- Het totaal kosten ga ongeveer 60€ bedragen
+**Eventuele extra kosten bij stroomkabel kunnen geraamd worden op 60€ :**
+- Extra stopcontact(en)
+- Aanleggen bekabeling tot nestkast
+- Isolatie Raspberry Pi tegen vocht
+- Afwerkingsmateriaal
 
-**Extra kosten voor gebruik van zonnepaneel**
-- Het isolatie voor batterij en Raspberry Pi tegen het vocht
-- Het kabel van zonnepaneel
-- Het aansluiting stukken voor batterij
-- Het totaal kosten ga ongeveer 150€ bedragen
+**Eventuele extra kosten bij installatie van zonnepanelen met batterij kunnen geraamd worden op 150€ :**
+- Isolatie batterij en Raspberry Pi tegen vocht
+- Bekabeling zonnepanelen
+- Aansluitstukken voor batterij
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
