@@ -1,6 +1,10 @@
 Het Python-programma heet ``Webserver.py``
 
-Wanneer een vogel het nestkast binnenkomt, zal de infrarood bewegingssensor beweging dedecteren en zal de cameraopname starten totdat er geen meer beweging is. Als er langer dan 5 minuten beweging is, stopt de camera met opnemen en begint opnieuw. Op die manier zijn de video's maximaal 5 minuten lang. De video's worden opgeslagen in de map ``/home/pi/Videos`` op de ownCloud-cloudopslagserver. Het python-programma draait continu op de Raspberry Pi.
+Wanneer er binnen in de nestkast activiteit (beweging) is, zal de infrarood bewegingssensor deze beweging detecteren. De camera begint de beelden op te nemen en zal stoppen als er geen beweging meer is.
+Indien de beweging in de nestkast langer dan 5 minuten duurt, stopt de camera heel even zodat het bestand kan worden bewaard op de ownCloud server. Daarna start de camera opnieuw met een opname. 
+Dit houdt in dat de videobestanden maximum 5 minuten duren en dat deze bestanden dus minder groot zijn dan bij een continu opname.
+De videobestanden worden opgeslagen in de map ``/home/pi/Videos`` op de ownCloud-cloudopslagserver. 
+Het python-programma draait continu op de Raspberry Pi.
 
 ## Uitbreiding nestkast
 - tijdopname kan je langer maken
