@@ -34,7 +34,7 @@
 
 - [Meer INFO over kopen van zonnepanelen](https://nl.banggood.com/150W-18V-Highly-Flexible-Monocrystalline-Solar-Panel-Connector-Car-Boat-Camping-p-1664111.html?rmmds=detail-left-hotproducts__1&cur_warehouse=USA)
 
-- [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](https://benl.rs-online.com/web/p/solar-power-regulators/9054536)
 - [Meer INFO over verbruik](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
 
