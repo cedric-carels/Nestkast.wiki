@@ -1,8 +1,9 @@
 hier kan je de kostprijs zien
 
 **Raspberry Pi**
--
-[Meer INFO over kopen van Raspberry Pi]()
+-vanaf 39,95€ dan de keuze naar jouw wat je erbij wil kopen
+
+[Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE)
 
 **omvormer tussen batterij en PI 4**
 - 
