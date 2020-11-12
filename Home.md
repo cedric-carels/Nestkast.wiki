@@ -37,26 +37,25 @@ Voor meer informatie over ownCloud en de instructies om ownCloud-server te insta
 
 **Software**
 
-Gelieve onderstaande link te gebruiken om meer informatie te krijgen over de software die werd gebruikt om de Raspberry Pi te 
-Hier bevindt je zicht meer uitleg over wat voor software in Raspberry Pi zit.
+Gelieve de link hieronder te gebruiken om meer informatie te krijgen over de verschillende bibliotheken die werden geïnstalleerd op de Raspberry Pi.
 
 [Meer INFO over de Software](https://github.com/cedric-carels/Nestkast/wiki/Software)
 
 **Installatiescript**
 
-Hier bevindt je zicht meer uitleg over instructies van installatiescript
+Gebruik de onderstaande link om meer informatie te krijgen over de instructies van het installatiescript.
 
 [Meer INFO over de Installatiescript](https://github.com/cedric-carels/Nestkast/wiki/Installatiescript)
 
 ## Voeding
-Raspberry Pi heeft stroom nodig, het kan op 2 mogelijke manier zijn:
-- Ligt jouw nestkast te ver van jouw huis (gebruik van zonnepanelen)
-- Ligt jouw nestkast dicht bij jouw thuis (gebruik van kabel)
+Raspberry Pi heeft stroom nodig. Dit kan op 2 verschillende manieren:
+- Zonnepanelen: Indien de nestkast ver verwijderd is van je woning
+- Stroomkabel: Indien de nestkast in de nabijheid ligt van je woning
 
 [Meer INFO over de Voeding](https://github.com/cedric-carels/Nestkast/wiki/Voeding)
 
 ## Kostprijs
-hier bevindt u zicht het kost prijs
+Door op de link hieronder te klikken krijg je een uitgebreide prijslijst met telkens verwijzing naar de desbetreffende website.
 
 [Meer INFO over de Kostprijs](https://github.com/cedric-carels/Nestkast/wiki/Kostprijs)
 
