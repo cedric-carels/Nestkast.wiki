@@ -32,7 +32,8 @@
 
 - [Meer INFO over kopen van batterijen](https://www.allekabels.be/loodaccu/1061/1357006/loodgel-accu-12-volt.html?gclid=Cj0KCQjwuL_8BRCXARIsAGiC51DVV9rER9cLQrudH0vOQka66Gr5DYu6LlS1ERCKnOl8yjK2RZd2XRAaAp_pEALw_wcB)
 
-- [Meer INFO over kopen van zonnepanelen](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van zonnepanelen](https://nl.banggood.com/150W-18V-Highly-Flexible-Monocrystalline-Solar-Panel-Connector-Car-Boat-Camping-p-1664111.html?rmmds=detail-left-hotproducts__1&cur_warehouse=USA)
+
 - [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 - [Meer INFO over verbruik](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
