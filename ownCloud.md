@@ -9,7 +9,7 @@ OwnCloud is een gratise filehostingapplicatie waarmee je een persoonlijke online
 
 De videobestanden die in het Nestkast opgenomen worden, worden op ownCloud opgeslagen zodat je op elke apparaat toegang hebt om de videobestanden te downloaden of te verwijderen. Meer uitleg in onderstaande link.
 
-[Meer INFO over ownCloud](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+[Meer INFO over hoe ownCloud installeren en configureren](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
