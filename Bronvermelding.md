@@ -3,18 +3,18 @@
 - https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home
 
 **Raspberry Pi Camera V2** 
-- [Meer INFO over de Raspberry Pi camera V2](https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home)
+- https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home
 
 **Bouwtips**
-- [Meer INFO over bouwtips](https://www.vogelbescherming.nl/in-mijn-tuin/nestkasten/zelf-een-nestkast-maken?gclid=CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE)
-- [Meer INFO over vogelsoorten](https://www.vogelbescherming.nl/docs/3c16bde1-2669-4db2-8400-7f7409b8ebb4.pdf?_ga=2.94727772.1506048378.1604766413-52419082.1604766413&_gac=1.194701151.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE)
+- https://www.vogelbescherming.nl/in-mijn-tuin/nestkasten/zelf-een-nestkast-maken?gclid=CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE
+- https://www.vogelbescherming.nl/docs/3c16bde1-2669-4db2-8400-7f7409b8ebb4.pdf?_ga=2.94727772.1506048378.1604766413-52419082.1604766413&_gac=1.194701151.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE
 
 **Zelf kopen**
-- [Naar de website van de verkoper van nestkastjes](https://www.vogelbeschermingshop.nl/vogels-in-de-tuin?_ga=2.167004030.1506048378.1604766413-52419082.1604766413&_gac=1.157584840.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE&cat=29&hole_size=33)
+- https://www.vogelbeschermingshop.nl/vogels-in-de-tuin?_ga=2.167004030.1506048378.1604766413-52419082.1604766413&_gac=1.157584840.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE&cat=29&hole_size=33
 
 ## Installatie - OwnCloud - Software
 **OwnCloud**
-- [Meer INFO over hoe ownCloud installeren en configureren](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/
 
 **Software**
 - [Meer INFO over Raspberry Pi als een gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
