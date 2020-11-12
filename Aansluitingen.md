@@ -2,8 +2,11 @@ Hoe je Raspberry Pi camera V2 en Raspberry Pi PIR bewegingssensor aansluit.
 
 **Raspberry Pi + Raspberry Pi camera V2**
 
-Om camera V2 connectie te maken met Raspberry Pi moet je eerst het Raspberry Pi camerapoort uittrekken zodat je de kabel met zilveren connectoren naar de micro-HDMI-poorten gericht is insteken.
-Daarna moet je Raspberry Pi camerapoort sluiten zodat het camera V2 goed vast is. Ziet het foto.
+Hoe sluit ik de camera V2 aan op de Raspberry Pi :
+- trek het zwart lipje van de micro-HDMI-poort naar boven
+- steek de camera v2 (zilveren connectoren met blauwe strip aan de achterkant) in de micro-HDMI-poort
+- druk het zwart lipje van de micro-HDMI-poort naar beneden
+Je camera V2 zit nu goed vast en is aangesloten. Zie foto.
 
 ![](https://github.com/cedric-carels/Nestkast/blob/main/Raspberry%20pi%204%20%2B%20camera%20v2.jpg)
 
