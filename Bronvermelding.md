@@ -22,6 +22,30 @@
 
 ## Voeding
 
+
+
+
+
+
+
+- [Meer INFO over kopen van omvormer tussen batterij en PI 4](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van batterijen](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van zonnepanelen](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over verbruik](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Kostprijs
 **Kopen van Raspberry Pi**
 - [Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE)
