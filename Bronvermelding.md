@@ -30,7 +30,8 @@
 
 - [Meer INFO over kopen van omvormer tussen batterij en PI 4](https://benl.rs-online.com/web/p/isolated-dc-dc-converters/0183821/?cm_mmc=BE-PPC-DS3A-_-google-_-DSA_BENL_EN_Power_Supplies_Transformers_Feed-_-Dc_Dc_Converters%7CIsolated_Dc_Dc_Converters%7CProducts-_-DYNAMIC+SEARCH+ADS&matchtype=b&dsa-727293886941&gclid=Cj0KCQjwuL_8BRCXARIsAGiC51BZ8z7AkiZM9kQ1JnunX4y0tZ7faFPwW2-ZUFSuO5UulA_ifzNNhGoaAsQEEALw_wcB&gclsrc=aw.ds)
 
-- [Meer INFO over kopen van batterijen](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
+- [Meer INFO over kopen van batterijen](https://www.allekabels.be/loodaccu/1061/1357006/loodgel-accu-12-volt.html?gclid=Cj0KCQjwuL_8BRCXARIsAGiC51DVV9rER9cLQrudH0vOQka66Gr5DYu6LlS1ERCKnOl8yjK2RZd2XRAaAp_pEALw_wcB)
+
 - [Meer INFO over kopen van zonnepanelen](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 - [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 - [Meer INFO over verbruik](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
