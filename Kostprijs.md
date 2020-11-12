@@ -1,4 +1,4 @@
-hier kan je de kostprijs zien
+Hierna vind je een overzicht van de eventuele kosten :
 
 **Raspberry Pi**
 
