@@ -8,5 +8,18 @@
 
 5. Ga naar [https://192.168.20.2/owncloud](https://192.168.20.2/owncloud) en zo ziet het eruit:
 
+![]()
+
+6. Nu moet je in ownCloud het gebruikersnaam en wachtwoord invullen en kies ook SQLite aan, en de rest moet je niet invullen.
+
+7. Voltooit het installatie van ownCloud.
+
+8. Dan kom jij in ownCloud-opslagserver
+
+![]()
+
+9. Dan vindt jij het document van video's staan, en in die document komen alle video's die jij opneemt met het Raspberry Pi camera V2 in.
+
+10. Je kan document nog altijd aanpassen, je kan bestand bewerken of verwijderen naar je keuze.
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
