@@ -1,4 +1,4 @@
-Hoe je Raspberry Pi camera V2 en Raspberry Pi PIR bewegingssensor aansluit.
+Hoe je Raspberry Pi camera V2 en Raspberry Pi PIR bewegingssensor aansluiten.
 
 **Raspberry Pi + Raspberry Pi camera V2**
 
