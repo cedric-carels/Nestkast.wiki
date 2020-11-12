@@ -10,10 +10,10 @@ De videobestanden worden opgeslagen in de map ``/home/pi/Videos`` op de ownCloud
 
 Het python-programma draait continu op de Raspberry Pi.
 
-## Uitbreiding nestkast
-- tijdopname kan je langer maken
-- wil je de temperatuur meten in het nestkast (gebruik van BMP280 of DHT11 of DHT22)
-- led branden als vogel in nestkast zit
-- wil je de lux meten buiten het nestkast
+## Uitbreiding programmatie
+- Wijziging tijdopname (korter of langer)
+- Meting van temperatuur in de nestkast (gebruik van BMP280 of DHT11 of DHT22)
+- Licht (led) laten branden bij beweging in nestkast
+- Meting van lux buiten nestkast
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
