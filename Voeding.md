@@ -2,6 +2,7 @@
 - Kan enkel als de nestkast niet ver van je woning is verwijderd
 - Indien de hoofdspanning van je huis uitvalt krijgt je Raspberry Pi geen stroom meer en werkt het systeem niet meer
 
+
 **Zonnepanelen en batterij:**
 
 Omdat het onmogelijk is om stroomkabels te voorzien midden in een bos, moet er naar een andere oplossing gezocht worden op de Raspberry Pi van stroom te voorzien. Dit kan om zonnepanelen in combinatie met een batterij te voorzien.
