@@ -19,7 +19,7 @@ Omdat het onmogelijk is om stroomkabels te voorzien midden in een bos, moet er n
 
 [Meer INFO over kopen van zonnepanelen](https://nl.banggood.com/150W-18V-Highly-Flexible-Monocrystalline-Solar-Panel-Connector-Car-Boat-Camping-p-1664111.html?rmmds=detail-left-hotproducts__1&cur_warehouse=USA)
 
-[Meer INFO over kopen van omvormer tussen zonnepaneel naar batterijbatterij](https://benl.rs-online.com/web/p/solar-power-regulators/9054536)
+[Meer INFO over kopen van omvormer tussen zonnepaneel naar batterij](https://benl.rs-online.com/web/p/solar-power-regulators/9054536)
 
 Om een idee te hebben over het verbruik van de Raspberry Pi, de zonnepanelen en de batterij, klik je op onderstaande link.
 
