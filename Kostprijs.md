@@ -8,9 +8,9 @@ hier kan je de kostprijs zien
 
 **Raspberry Pi camera V2**
 
--het kost 23,66€
+-het kost 26,66€
 
-[Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE)
+[Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-camera-module-v2)
 
 **PIR bewegingssensor**
 
