@@ -45,7 +45,9 @@ PIR staat voor passieve infrarooddetectie. De sensor meet variaties van infraroo
 ![](https://github.com/cedric-carels/Nestkast/blob/main/PIR%20bewegingssensor.jpg)
 
 # Nestkast
-**zelf bouwen, bouwtips:**
+Het type nestkast is afhankelijk van de soort vogel die je wenst aan te trekken in je nestkast. Je zal dus moeten opletten op de specificaties die vereist worden voor de vogelsoort.
+
+**Zelf bouwen - bouwtips:**
 - Gebruik altijd natuurlijke materialen zoals hout. De kast moet tegen weer en wind bestand zijn.
 - Hout moet minstens anderhalve centimeter dik zijn.
 - Het dak moet in elk geval waterdicht zijn.
@@ -58,8 +60,9 @@ PIR staat voor passieve infrarooddetectie. De sensor meet variaties van infraroo
 
 [Meer INFO over zelf bouwen: soorten vogels](https://www.vogelbescherming.nl/docs/3c16bde1-2669-4db2-8400-7f7409b8ebb4.pdf?_ga=2.94727772.1506048378.1604766413-52419082.1604766413&_gac=1.194701151.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE)
 
-**zelf kopen:**
-- wil je niet zelf bouwen, geen probleem. Je kan kopen, maar let op welke soort vogels jij wil hebben in je nestkast hebben.
+**Zelf kopen:**
+
+Ben je niet echt handig of is houtbewerking niet je ding, dan kan je een nestkast kopen. Hieronder een link naar de website van de verkoper.
 
 [Meer INFO over kopen nestkast](https://www.vogelbeschermingshop.nl/vogels-in-de-tuin?_ga=2.167004030.1506048378.1604766413-52419082.1604766413&_gac=1.157584840.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE&cat=29&hole_size=33)
 
