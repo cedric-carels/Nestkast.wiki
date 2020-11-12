@@ -13,10 +13,10 @@ De beelden kunnen gemakkelijk bekeken worden op je GSM, laptop, tablet of vaste 
 
 [Meer INFO over de Onderdelen](https://github.com/cedric-carels/Nestkast/wiki/Onderdelen)
 
-## Schema
+## Aansluitingen
 Hoe je Raspberry Pi camera V2 en Raspberry Pi PIR bewegingssensor aansluit.
 
-[Meer INFO over de Schematisch](https://github.com/cedric-carels/Nestkast/wiki/Schematisch)
+[Meer INFO over de aansluitingen](https://github.com/cedric-carels/Nestkast/wiki/Aansluitingen)
 
 ## Nestkast
 Aangezien er veel verschillende vogels bestaan die elk een specifieke broedplaats zullen kiezen, vind je hierna meer informatie over de verschillende nestkasttypes.
