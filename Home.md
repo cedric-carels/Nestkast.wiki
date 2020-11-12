@@ -47,8 +47,8 @@ Voor meer informatie over ownCloud en de instructies om ownCloud-server te insta
 
 ## Voeding
 Raspberry Pi heeft stroom nodig. Dit kan op 2 verschillende manieren:
-- Zonnepanelen: Indien de nestkast ver verwijderd is van je woning
 - Stroomkabel: Indien de nestkast in de nabijheid ligt van je woning
+- Zonnepanelen: Indien de nestkast ver verwijderd is van je woning
 
 [Meer INFO over de Voeding](https://github.com/cedric-carels/Nestkast/wiki/Voeding)
 
