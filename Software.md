@@ -13,7 +13,7 @@ Het betreft de verschillende bibliotheken die gebruikt worden in de programmatie
 [Meer INFO over Raspberry Pi als een gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
 ### OwnCloud
-zorgt ervoor dat je kan inloggen op ownCloud
+Zorgt ervoor dat je kan inloggen op ownCloud
 - ``apache2``
 - ``PHP``
 
