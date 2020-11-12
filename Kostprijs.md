@@ -18,18 +18,9 @@ hier kan je de kostprijs zien
 
 [Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/pir-infrared-motion-sensor-hc-sr501)
 
-
-
-
-
-
-
-
-
-
-
-**omvormer tussen batterij en PI 4**
+**Omvormer tussen batterij en PI 4**
 - 
+
 [Meer INFO over kopen van omvormer tussen batterij en PI 4](https://benl.rs-online.com/web/p/isolated-dc-dc-converters/0183821/?cm_mmc=BE-PPC-DS3A-_-google-_-DSA_BENL_EN_Power_Supplies_Transformers_Feed-_-Dc_Dc_Converters%7CIsolated_Dc_Dc_Converters%7CProducts-_-DYNAMIC+SEARCH+ADS&matchtype=b&dsa-727293886941&gclid=Cj0KCQjwuL_8BRCXARIsAGiC51BZ8z7AkiZM9kQ1JnunX4y0tZ7faFPwW2-ZUFSuO5UulA_ifzNNhGoaAsQEEALw_wcB&gclsrc=aw.ds)
 - Batterij
 
