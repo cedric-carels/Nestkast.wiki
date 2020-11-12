@@ -1,4 +1,4 @@
-Het software is wat voor bibliotheken zitten er in het Raspberry Pi
+Het betreft de verschillende bibliotheken die gebruikt worden in de programmatie
 
 ### Raspberry Pi als een gerouteerd draadloos toegangspunt
 **Toegangspunt en de netwerkbeheersoftware**
