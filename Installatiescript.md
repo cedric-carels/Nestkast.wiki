@@ -8,7 +8,7 @@
 
 5. Ga naar [https://192.168.20.2/owncloud](https://192.168.20.2/owncloud) en zo ziet het eruit:
 
-![](https://github.com/cedric-carels/Nestkast/blob/main/ownCloud.files.png)
+![](https://github.com/cedric-carels/Nestkast/blob/main/owncloud-setup.png)
 
 6. Nu moet je in ownCloud het gebruikersnaam en wachtwoord invullen en kies ook SQLite aan, en de rest moet je niet invullen.
 
