@@ -2,22 +2,27 @@ hier kan je de kostprijs zien
 
 **Raspberry Pi**
 
--vanaf 39,95€ dan de keuze naar jouw wat je erbij wil kopen
+-Vanaf 39,95€ dan de keuze naar jouw wat je erbij wil kopen
 
 [Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE)
 
 **Raspberry Pi camera V2**
 
--het kost 26,66€
+-Het kost 26,66€
 
 [Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-camera-module-v2)
 
 **PIR bewegingssensor**
 
--het kost 5,30€
+-Het kost 5,30€
 
 [Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/pir-infrared-motion-sensor-hc-sr501)
 
+**Nestkast**
+
+-Het prijs kan tussen 7,19€ en 89,99€
+
+[Meer INFO over kopen van Raspberry Pi](https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE)
 **Omvormer tussen batterij en PI 4**
 - 
 
