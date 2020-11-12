@@ -23,7 +23,7 @@ Voor meer informatie over de werking van het Python-programma, gelieve onderstaa
 
 [Meer INFO over de Python-programma](https://github.com/cedric-carels/Nestkast/wiki/Python-programma)
 
-## Installatie
+## Installatie - Software - OwnCloud
 **Installatiescript**
 
 Gebruik de onderstaande link om meer informatie te krijgen over de instructies van het installatiescript.
