@@ -52,3 +52,9 @@ Raspberry Pi heeft stroom nodig, het kan op 2 mogelijke manier zijn:
 - Ligt jouw nestkast dicht bij jouw thuis (gebruik van kabel)
 
 [Meer INFO over de Voeding](https://github.com/cedric-carels/Nestkast/wiki/Voeding)
+
+## Kostprijs
+hier bevindt u zicht het kost prijs
+
+[Meer INFO over de Kostprijs](https://github.com/cedric-carels/Nestkast/wiki/Kostprijs)
+
