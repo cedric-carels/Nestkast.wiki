@@ -1,5 +1,5 @@
 **Stroomkabel**
-'- Kan enkel als de nestkast niet ver van je woning is verwijderd
+- Kan enkel als de nestkast niet ver van je woning is verwijderd
 - Indien de hoofdspanning van je huis uitvalt krijgt je Raspberry Pi geen stroom meer en werkt het systeem niet meer
 
 **Zonnepanelen en batterij:**
