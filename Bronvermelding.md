@@ -3,7 +3,7 @@
 **Raspberry Pi 4**
 - https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home
 
-**Camerra V2**
+**Camera V2**
 - https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home
 
 **PIR Bewegingssensor**
@@ -15,9 +15,8 @@
 **Vogelsoorten**
 - https://www.vogelbescherming.nl/docs/3c16bde1-2669-4db2-8400-7f7409b8ebb4.pdf?_ga=2.94727772.1506048378.1604766413-52419082.1604766413&_gac=1.194701151.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE
 
-**Website verkoper = Vogelbescherming Nederland**
+**Website verkoper**
 - https://www.vogelbeschermingshop.nl/vogels-in-de-tuin?_ga=2.167004030.1506048378.1604766413-52419082.1604766413&_gac=1.157584840.1604766517.CjwKCAiAqJn9BRB0EiwAJ1SztbhBkI_HRnPok7Wg7_hV0F0KqquP_nkxm5ieftxxmkUgWzC5An8jYxoCZb8QAvD_BwE&cat=29&hole_size=33
-
 
 ## INSTALLATIESCRIPT – SOFTWARE - OWNCLOUD
 
@@ -27,10 +26,7 @@
 **Owncloud**
 - http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/
 
-
-
-
-##VOEDING – DEEL ZONNEPANELEN
+## VOEDING – DEEL ZONNEPANELEN
 
 **Omvormer tussen batterij en PI4**
 - https://benl.rs-online.com/web/p/isolated-dc-dc-converters/0183821/?cm_mmc=BE-PPC-DS3A-_-google-_-DSA_BENL_EN_Power_Supplies_Transformers_Feed-_-Dc_Dc_Converters%7CIsolated_Dc_Dc_Converters%7CProducts-_-DYNAMIC+SEARCH+ADS&matchtype=b&dsa-727293886941&gclid=Cj0KCQjwuL_8BRCXARIsAGiC51BZ8z7AkiZM9kQ1JnunX4y0tZ7faFPwW2-ZUFSuO5UulA_ifzNNhGoaAsQEEALw_wcB&gclsrc=aw.ds
@@ -44,12 +40,10 @@
 **Omvormer tussen zonnepanelen en batterij**
 - https://benl.rs-online.com/web/p/solar-power-regulators/9054536
 
-
-##KOSTPRIJS
+## KOSTPRIJS
 
 **Raspberry Pi 4**
 - https://www.sossolutions.nl/raspberry-pi-4-model-b-2gb?gclid=CjwKCAiAtK79BRAIEiwA4OskBgjEZmLXsPn-E_JbNrl0xu5Hf0F-d3gMcMUAD0eOKcQOktRl5sctgBoCIykQAvD_BwE
-
 
 **Raspberry Pi 4 camera V2**
 - https://www.sossolutions.nl/raspberry-camera-module-v2
