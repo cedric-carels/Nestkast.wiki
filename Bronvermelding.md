@@ -17,7 +17,7 @@
 - [Meer INFO over hoe ownCloud installeren en configureren](http://blog.evomailserver.com/how-to-install-and-configure-owncloud-10-on-raspberry-pi/)
 
 **Software**
-- [Meer INFO over kopen van Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
+- [Meer INFO over Raspberry Pi als een gerouteerd draadloos toegangspunt](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 - [Meer INFO over kopen van Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
 ## Voeding
