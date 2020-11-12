@@ -42,7 +42,7 @@ hier kan je de kostprijs zien
 
 [Meer INFO over kopen van omvormer tussen zonnepaneel naar batterijbatterij](https://benl.rs-online.com/web/p/solar-power-regulators/9054536)
 
-**Zonnepaneel
+**Zonnepaneel**
 
 - Het kost 68,56€
 
