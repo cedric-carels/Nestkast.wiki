@@ -4,7 +4,7 @@
 
 3. Om installatiescript uit te voeren typ je ``sudo ./installatiescript.sh``. Wacht een tijdje tot alle programma's op de Raspberry Pi geïnstalleerd zijn.
 
-4.Zoek naar een beschikbaar wifi-netwerk op je computer en maak verbinding met je Raspberry Pi. Het Pi-netwerk is ``NestkastCam``. Het wachtwoord is ``NestkastCam``.
+4. Zoek naar een beschikbaar wifi-netwerk op je computer en maak verbinding met je Raspberry Pi. Het Pi-netwerk is ``NestkastCam``. Het wachtwoord is ``NestkastCam``.
 
 5. Ga naar [https://192.168.20.2/owncloud](https://192.168.20.2/owncloud). Dit moet je krijgen :
 
