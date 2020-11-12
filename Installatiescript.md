@@ -6,7 +6,7 @@
 
 4.Zoek nu naar beschikbare wifi-netwerk op uw computer en maak verbinding met je Raspberry Pi. Het Pi-netwerk dat ``NestkastCam`` met een wachtwoord ``NestkastCam``.
 
-5. Ga naar [https://xxx.xxx.xxx.xxx/owncloud](https://xxx.xxx.xxx.xxx/owncloud) en zo ziet het eruit:
+5. Ga naar [https://192.168.20.2/owncloud](https://192.168.20.2/owncloud) en zo ziet het eruit:
 
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
