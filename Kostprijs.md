@@ -52,10 +52,12 @@ hier kan je de kostprijs zien
 - Het extra voorzien stopcontact
 - Het kabel aanleggen tot vogelhuis
 - Het afwerking materiaal
+- Het totaal kosten ga ongeveer 60€ bedragen
 
 **Extra kosten voor gebruik van zonnepaneel**
 - Het isolatie voor batterij en Raspberry Pi tegen het vocht
 - Het kabel van zonnepaneel
-- Het aansluiting stukken voor batterij 
+- Het aansluiting stukken voor batterij
+- Het totaal kosten ga ongeveer 150€ bedragen
 
 [Terug naar huis](https://github.com/cedric-carels/Nestkast/wiki)
